@@ -83,3 +83,15 @@ main { background: var(--white); }
   main { background: var(--white); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .outcome:hover { transform: none; } }
+.page-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.page-navigation .forward-link {
+  margin-left: auto;
+  text-align: right;
+}
