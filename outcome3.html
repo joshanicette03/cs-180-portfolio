@@ -144,14 +144,14 @@
       shooting and sees that a contest gives it 0, the shooting branch
       can finish with a value of at most 0. The defender already has
       a response that makes shooting worse than passing, so the
-      algorithm can skip evaluating what happens if t he defender
+      algorithm can skip evaluating what happens if the defender
       stays back.
     </p>
   </section>
 <br></br>
   <section class="evidence-section" aria-labelledby="connection">
     <h3 id="connection">Connection to the Search and Optimization</h3>
-    <p>Our <strong>BFS, DFS, and A*</strong> activities helped me distinguish finding a solution from finding the lowest-cost solution. BFS searches by depth, so it finds a path with the fewest steps, but that path is not necessarily cheapest when actions have different costs. A* uses both the cost already incurred and a heuristic estimate of the remaining cost. The Q-learning simulator introduced another approach: an agent can improve its decisions through rewards from interacting with an environment. This helped me distinguish planning through a known problem model from learning action values through experience. My FPGA example applies search to a workflow with specified costs, while my fan-control example applies reinforcement learning to repeated decisions with consequences.</p>
+    <p>The <strong>BFS, DFS, and A*</strong> activities helped me distinguish finding a solution from finding the lowest-cost solution. BFS searches by depth, so it finds a path with the fewest steps, but that path is not necessarily cheapest when actions have different costs. A* uses both the cost already incurred and a heuristic estimate of the remaining cost. The Q-learning simulator introduced another approach: an agent can improve its decisions through rewards from interacting with an environment. This helped me distinguish planning through a known problem model from learning action values through experience. My FPGA example applies search to a workflow with specified costs, while my fan-control example applies reinforcement learning to repeated decisions with consequences.</p>
   </section>
 </div>
 <a class="back-link" href="index.html">← Back to About Me</a>
